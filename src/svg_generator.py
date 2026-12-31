@@ -55,7 +55,7 @@ def render_shelves(year: int, current: int, previous: int) -> str:
           <rect width="540" height="6" fill="#a77c53"/>
           <rect width="540" height="1" fill="#cfaa7b"/>
         </g>''')
-    parts.append('<text class="note" x="8" y="291">One book per completed read · All genres</text></svg>')
+    parts.append('<text class="note" x="8" y="291">All genres</text></svg>')
     return "\n".join(parts)
 
 
