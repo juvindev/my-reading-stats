@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="700" height="304"
       viewBox="0 0 700 304" role="img" aria-labelledby="heading description">
       <title id="heading">Books read</title>
-      <desc id="description">2026 so far: 30. 2025: 26. All genres.</desc>
+      <desc id="description">2027 so far: 0. 2026: 30. All genres.</desc>
       <style>
         text {font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
                fill: #24292f; font-size: 23px}
@@ -12,315 +12,15 @@
         }
       </style>
       <text x="8" y="30" class="bold">Books read</text>
-<text x="8" y="104">2026</text>
-<text class="bold" x="685" y="104" text-anchor="end">30</text>
-<g class="book" transform="translate(90.0000 80) scale(0.977778 1)">
-      <rect width="15" height="48" fill="#50866c"/>
-      <rect width="2.5" height="48" fill="#fff" opacity=".21"/>
-      <rect x="13.5" width="1.5" height="48" fill="#000" opacity=".15"/>
-      <g fill="#f3d9a8" opacity=".85">
-        <rect x="2.5" y="8" width="10" height="4"/>
-        <rect x="4" y="15" width="6" height="14"/>
-        <rect x="2.5" y="36" width="10" height="3"/>
-      </g>
-    </g>
-<g class="book" transform="translate(107.6000 67) scale(0.977778 1)">
-      <rect width="15" height="61" fill="#527b8b"/>
-      <rect width="2.5" height="61" fill="#fff" opacity=".21"/>
-      <rect x="13.5" width="1.5" height="61" fill="#000" opacity=".15"/>
-      <g fill="#f3d9a8" opacity=".85">
-        <rect x="2.5" y="8" width="10" height="4"/>
-        
-        <rect x="2.5" y="49" width="10" height="3"/>
-      </g>
-    </g>
-<g class="book" transform="translate(125.2000 80) scale(0.977778 1)">
-      <rect width="15" height="48" fill="#90835f"/>
-      <rect width="2.5" height="48" fill="#fff" opacity=".21"/>
-      <rect x="13.5" width="1.5" height="48" fill="#000" opacity=".15"/>
-      <g fill="#f3d9a8" opacity=".85">
-        <rect x="2.5" y="8" width="10" height="4"/>
-        
-        <rect x="2.5" y="36" width="10" height="3"/>
-      </g>
-    </g>
-<g class="book" transform="translate(142.8000 67) scale(0.977778 1)">
-      <rect width="15" height="61" fill="#c79e59"/>
-      <rect width="2.5" height="61" fill="#fff" opacity=".21"/>
-      <rect x="13.5" width="1.5" height="61" fill="#000" opacity=".15"/>
-      <g fill="#f3d9a8" opacity=".85">
-        <rect x="2.5" y="8" width="10" height="4"/>
-        <rect x="4" y="15" width="6" height="14"/>
-        <rect x="2.5" y="49" width="10" height="3"/>
-      </g>
-    </g>
-<g class="book" transform="translate(160.4000 80) scale(0.977778 1)">
-      <rect width="15" height="48" fill="#709b75"/>
-      <rect width="2.5" height="48" fill="#fff" opacity=".21"/>
-      <rect x="13.5" width="1.5" height="48" fill="#000" opacity=".15"/>
-      <g fill="#f3d9a8" opacity=".85">
-        <rect x="2.5" y="8" width="10" height="4"/>
-        
-        <rect x="2.5" y="36" width="10" height="3"/>
-      </g>
-    </g>
-<g class="book" transform="translate(178.0000 67) scale(0.977778 1)">
-      <rect width="15" height="61" fill="#ba8051"/>
-      <rect width="2.5" height="61" fill="#fff" opacity=".21"/>
-      <rect x="13.5" width="1.5" height="61" fill="#000" opacity=".15"/>
-      <g fill="#f3d9a8" opacity=".85">
-        <rect x="2.5" y="8" width="10" height="4"/>
-        
-        <rect x="2.5" y="49" width="10" height="3"/>
-      </g>
-    </g>
-<g class="book" transform="translate(195.6000 80) scale(0.977778 1)">
-      <rect width="15" height="48" fill="#996558"/>
-      <rect width="2.5" height="48" fill="#fff" opacity=".21"/>
-      <rect x="13.5" width="1.5" height="48" fill="#000" opacity=".15"/>
-      <g fill="#f3d9a8" opacity=".85">
-        <rect x="2.5" y="8" width="10" height="4"/>
-        <rect x="4" y="15" width="6" height="14"/>
-        <rect x="2.5" y="36" width="10" height="3"/>
-      </g>
-    </g>
-<g class="book" transform="translate(213.2000 67) scale(0.977778 1)">
-      <rect width="15" height="61" fill="#50866c"/>
-      <rect width="2.5" height="61" fill="#fff" opacity=".21"/>
-      <rect x="13.5" width="1.5" height="61" fill="#000" opacity=".15"/>
-      <g fill="#f3d9a8" opacity=".85">
-        <rect x="2.5" y="8" width="10" height="4"/>
-        
-        <rect x="2.5" y="49" width="10" height="3"/>
-      </g>
-    </g>
-<g class="book" transform="translate(230.8000 80) scale(0.977778 1)">
-      <rect width="15" height="48" fill="#527b8b"/>
-      <rect width="2.5" height="48" fill="#fff" opacity=".21"/>
-      <rect x="13.5" width="1.5" height="48" fill="#000" opacity=".15"/>
-      <g fill="#f3d9a8" opacity=".85">
-        <rect x="2.5" y="8" width="10" height="4"/>
-        
-        <rect x="2.5" y="36" width="10" height="3"/>
-      </g>
-    </g>
-<g class="book" transform="translate(248.4000 67) scale(0.977778 1)">
-      <rect width="15" height="61" fill="#90835f"/>
-      <rect width="2.5" height="61" fill="#fff" opacity=".21"/>
-      <rect x="13.5" width="1.5" height="61" fill="#000" opacity=".15"/>
-      <g fill="#f3d9a8" opacity=".85">
-        <rect x="2.5" y="8" width="10" height="4"/>
-        <rect x="4" y="15" width="6" height="14"/>
-        <rect x="2.5" y="49" width="10" height="3"/>
-      </g>
-    </g>
-<g class="book" transform="translate(266.0000 80) scale(0.977778 1)">
-      <rect width="15" height="48" fill="#c79e59"/>
-      <rect width="2.5" height="48" fill="#fff" opacity=".21"/>
-      <rect x="13.5" width="1.5" height="48" fill="#000" opacity=".15"/>
-      <g fill="#f3d9a8" opacity=".85">
-        <rect x="2.5" y="8" width="10" height="4"/>
-        
-        <rect x="2.5" y="36" width="10" height="3"/>
-      </g>
-    </g>
-<g class="book" transform="translate(283.6000 67) scale(0.977778 1)">
-      <rect width="15" height="61" fill="#709b75"/>
-      <rect width="2.5" height="61" fill="#fff" opacity=".21"/>
-      <rect x="13.5" width="1.5" height="61" fill="#000" opacity=".15"/>
-      <g fill="#f3d9a8" opacity=".85">
-        <rect x="2.5" y="8" width="10" height="4"/>
-        
-        <rect x="2.5" y="49" width="10" height="3"/>
-      </g>
-    </g>
-<g class="book" transform="translate(301.2000 80) scale(0.977778 1)">
-      <rect width="15" height="48" fill="#ba8051"/>
-      <rect width="2.5" height="48" fill="#fff" opacity=".21"/>
-      <rect x="13.5" width="1.5" height="48" fill="#000" opacity=".15"/>
-      <g fill="#f3d9a8" opacity=".85">
-        <rect x="2.5" y="8" width="10" height="4"/>
-        <rect x="4" y="15" width="6" height="14"/>
-        <rect x="2.5" y="36" width="10" height="3"/>
-      </g>
-    </g>
-<g class="book" transform="translate(318.8000 67) scale(0.977778 1)">
-      <rect width="15" height="61" fill="#996558"/>
-      <rect width="2.5" height="61" fill="#fff" opacity=".21"/>
-      <rect x="13.5" width="1.5" height="61" fill="#000" opacity=".15"/>
-      <g fill="#f3d9a8" opacity=".85">
-        <rect x="2.5" y="8" width="10" height="4"/>
-        
-        <rect x="2.5" y="49" width="10" height="3"/>
-      </g>
-    </g>
-<g class="book" transform="translate(336.4000 80) scale(0.977778 1)">
-      <rect width="15" height="48" fill="#50866c"/>
-      <rect width="2.5" height="48" fill="#fff" opacity=".21"/>
-      <rect x="13.5" width="1.5" height="48" fill="#000" opacity=".15"/>
-      <g fill="#f3d9a8" opacity=".85">
-        <rect x="2.5" y="8" width="10" height="4"/>
-        
-        <rect x="2.5" y="36" width="10" height="3"/>
-      </g>
-    </g>
-<g class="book" transform="translate(354.0000 67) scale(0.977778 1)">
-      <rect width="15" height="61" fill="#527b8b"/>
-      <rect width="2.5" height="61" fill="#fff" opacity=".21"/>
-      <rect x="13.5" width="1.5" height="61" fill="#000" opacity=".15"/>
-      <g fill="#f3d9a8" opacity=".85">
-        <rect x="2.5" y="8" width="10" height="4"/>
-        <rect x="4" y="15" width="6" height="14"/>
-        <rect x="2.5" y="49" width="10" height="3"/>
-      </g>
-    </g>
-<g class="book" transform="translate(371.6000 80) scale(0.977778 1)">
-      <rect width="15" height="48" fill="#90835f"/>
-      <rect width="2.5" height="48" fill="#fff" opacity=".21"/>
-      <rect x="13.5" width="1.5" height="48" fill="#000" opacity=".15"/>
-      <g fill="#f3d9a8" opacity=".85">
-        <rect x="2.5" y="8" width="10" height="4"/>
-        
-        <rect x="2.5" y="36" width="10" height="3"/>
-      </g>
-    </g>
-<g class="book" transform="translate(389.2000 67) scale(0.977778 1)">
-      <rect width="15" height="61" fill="#c79e59"/>
-      <rect width="2.5" height="61" fill="#fff" opacity=".21"/>
-      <rect x="13.5" width="1.5" height="61" fill="#000" opacity=".15"/>
-      <g fill="#f3d9a8" opacity=".85">
-        <rect x="2.5" y="8" width="10" height="4"/>
-        
-        <rect x="2.5" y="49" width="10" height="3"/>
-      </g>
-    </g>
-<g class="book" transform="translate(406.8000 80) scale(0.977778 1)">
-      <rect width="15" height="48" fill="#709b75"/>
-      <rect width="2.5" height="48" fill="#fff" opacity=".21"/>
-      <rect x="13.5" width="1.5" height="48" fill="#000" opacity=".15"/>
-      <g fill="#f3d9a8" opacity=".85">
-        <rect x="2.5" y="8" width="10" height="4"/>
-        <rect x="4" y="15" width="6" height="14"/>
-        <rect x="2.5" y="36" width="10" height="3"/>
-      </g>
-    </g>
-<g class="book" transform="translate(424.4000 67) scale(0.977778 1)">
-      <rect width="15" height="61" fill="#ba8051"/>
-      <rect width="2.5" height="61" fill="#fff" opacity=".21"/>
-      <rect x="13.5" width="1.5" height="61" fill="#000" opacity=".15"/>
-      <g fill="#f3d9a8" opacity=".85">
-        <rect x="2.5" y="8" width="10" height="4"/>
-        
-        <rect x="2.5" y="49" width="10" height="3"/>
-      </g>
-    </g>
-<g class="book" transform="translate(442.0000 80) scale(0.977778 1)">
-      <rect width="15" height="48" fill="#996558"/>
-      <rect width="2.5" height="48" fill="#fff" opacity=".21"/>
-      <rect x="13.5" width="1.5" height="48" fill="#000" opacity=".15"/>
-      <g fill="#f3d9a8" opacity=".85">
-        <rect x="2.5" y="8" width="10" height="4"/>
-        
-        <rect x="2.5" y="36" width="10" height="3"/>
-      </g>
-    </g>
-<g class="book" transform="translate(459.6000 67) scale(0.977778 1)">
-      <rect width="15" height="61" fill="#50866c"/>
-      <rect width="2.5" height="61" fill="#fff" opacity=".21"/>
-      <rect x="13.5" width="1.5" height="61" fill="#000" opacity=".15"/>
-      <g fill="#f3d9a8" opacity=".85">
-        <rect x="2.5" y="8" width="10" height="4"/>
-        <rect x="4" y="15" width="6" height="14"/>
-        <rect x="2.5" y="49" width="10" height="3"/>
-      </g>
-    </g>
-<g class="book" transform="translate(477.2000 80) scale(0.977778 1)">
-      <rect width="15" height="48" fill="#527b8b"/>
-      <rect width="2.5" height="48" fill="#fff" opacity=".21"/>
-      <rect x="13.5" width="1.5" height="48" fill="#000" opacity=".15"/>
-      <g fill="#f3d9a8" opacity=".85">
-        <rect x="2.5" y="8" width="10" height="4"/>
-        
-        <rect x="2.5" y="36" width="10" height="3"/>
-      </g>
-    </g>
-<g class="book" transform="translate(494.8000 67) scale(0.977778 1)">
-      <rect width="15" height="61" fill="#90835f"/>
-      <rect width="2.5" height="61" fill="#fff" opacity=".21"/>
-      <rect x="13.5" width="1.5" height="61" fill="#000" opacity=".15"/>
-      <g fill="#f3d9a8" opacity=".85">
-        <rect x="2.5" y="8" width="10" height="4"/>
-        
-        <rect x="2.5" y="49" width="10" height="3"/>
-      </g>
-    </g>
-<g class="book" transform="translate(512.4000 80) scale(0.977778 1)">
-      <rect width="15" height="48" fill="#c79e59"/>
-      <rect width="2.5" height="48" fill="#fff" opacity=".21"/>
-      <rect x="13.5" width="1.5" height="48" fill="#000" opacity=".15"/>
-      <g fill="#f3d9a8" opacity=".85">
-        <rect x="2.5" y="8" width="10" height="4"/>
-        <rect x="4" y="15" width="6" height="14"/>
-        <rect x="2.5" y="36" width="10" height="3"/>
-      </g>
-    </g>
-<g class="book" transform="translate(530.0000 67) scale(0.977778 1)">
-      <rect width="15" height="61" fill="#709b75"/>
-      <rect width="2.5" height="61" fill="#fff" opacity=".21"/>
-      <rect x="13.5" width="1.5" height="61" fill="#000" opacity=".15"/>
-      <g fill="#f3d9a8" opacity=".85">
-        <rect x="2.5" y="8" width="10" height="4"/>
-        
-        <rect x="2.5" y="49" width="10" height="3"/>
-      </g>
-    </g>
-<g class="book" transform="translate(547.6000 80) scale(0.977778 1)">
-      <rect width="15" height="48" fill="#ba8051"/>
-      <rect width="2.5" height="48" fill="#fff" opacity=".21"/>
-      <rect x="13.5" width="1.5" height="48" fill="#000" opacity=".15"/>
-      <g fill="#f3d9a8" opacity=".85">
-        <rect x="2.5" y="8" width="10" height="4"/>
-        
-        <rect x="2.5" y="36" width="10" height="3"/>
-      </g>
-    </g>
-<g class="book" transform="translate(565.2000 67) scale(0.977778 1)">
-      <rect width="15" height="61" fill="#996558"/>
-      <rect width="2.5" height="61" fill="#fff" opacity=".21"/>
-      <rect x="13.5" width="1.5" height="61" fill="#000" opacity=".15"/>
-      <g fill="#f3d9a8" opacity=".85">
-        <rect x="2.5" y="8" width="10" height="4"/>
-        <rect x="4" y="15" width="6" height="14"/>
-        <rect x="2.5" y="49" width="10" height="3"/>
-      </g>
-    </g>
-<g class="book" transform="translate(582.8000 80) scale(0.977778 1)">
-      <rect width="15" height="48" fill="#50866c"/>
-      <rect width="2.5" height="48" fill="#fff" opacity=".21"/>
-      <rect x="13.5" width="1.5" height="48" fill="#000" opacity=".15"/>
-      <g fill="#f3d9a8" opacity=".85">
-        <rect x="2.5" y="8" width="10" height="4"/>
-        
-        <rect x="2.5" y="36" width="10" height="3"/>
-      </g>
-    </g>
-<g class="book" transform="translate(600.4000 67) scale(0.977778 1)">
-      <rect width="15" height="61" fill="#527b8b"/>
-      <rect width="2.5" height="61" fill="#fff" opacity=".21"/>
-      <rect x="13.5" width="1.5" height="61" fill="#000" opacity=".15"/>
-      <g fill="#f3d9a8" opacity=".85">
-        <rect x="2.5" y="8" width="10" height="4"/>
-        
-        <rect x="2.5" y="49" width="10" height="3"/>
-      </g>
-    </g>
+<text x="8" y="104">2027</text>
+<text class="bold" x="685" y="104" text-anchor="end">0</text>
 <g transform="translate(84 128)">
           <rect width="540" height="10" fill="#79583f"/>
           <rect width="540" height="6" fill="#a77c53"/>
           <rect width="540" height="1" fill="#cfaa7b"/>
         </g>
-<text x="8" y="208">2025</text>
-<text class="bold" x="685" y="208" text-anchor="end">26</text>
+<text x="8" y="208">2026</text>
+<text class="bold" x="685" y="208" text-anchor="end">30</text>
 <g class="book" transform="translate(90.0000 184) scale(0.977778 1)">
       <rect width="15" height="48" fill="#c79e59"/>
       <rect width="2.5" height="48" fill="#fff" opacity=".21"/>
@@ -581,9 +281,49 @@
         <rect x="2.5" y="49" width="10" height="3"/>
       </g>
     </g>
+<g class="book" transform="translate(547.6000 184) scale(0.977778 1)">
+      <rect width="15" height="48" fill="#527b8b"/>
+      <rect width="2.5" height="48" fill="#fff" opacity=".21"/>
+      <rect x="13.5" width="1.5" height="48" fill="#000" opacity=".15"/>
+      <g fill="#f3d9a8" opacity=".85">
+        <rect x="2.5" y="8" width="10" height="4"/>
+        
+        <rect x="2.5" y="36" width="10" height="3"/>
+      </g>
+    </g>
+<g class="book" transform="translate(565.2000 171) scale(0.977778 1)">
+      <rect width="15" height="61" fill="#90835f"/>
+      <rect width="2.5" height="61" fill="#fff" opacity=".21"/>
+      <rect x="13.5" width="1.5" height="61" fill="#000" opacity=".15"/>
+      <g fill="#f3d9a8" opacity=".85">
+        <rect x="2.5" y="8" width="10" height="4"/>
+        <rect x="4" y="15" width="6" height="14"/>
+        <rect x="2.5" y="49" width="10" height="3"/>
+      </g>
+    </g>
+<g class="book" transform="translate(582.8000 184) scale(0.977778 1)">
+      <rect width="15" height="48" fill="#c79e59"/>
+      <rect width="2.5" height="48" fill="#fff" opacity=".21"/>
+      <rect x="13.5" width="1.5" height="48" fill="#000" opacity=".15"/>
+      <g fill="#f3d9a8" opacity=".85">
+        <rect x="2.5" y="8" width="10" height="4"/>
+        
+        <rect x="2.5" y="36" width="10" height="3"/>
+      </g>
+    </g>
+<g class="book" transform="translate(600.4000 171) scale(0.977778 1)">
+      <rect width="15" height="61" fill="#709b75"/>
+      <rect width="2.5" height="61" fill="#fff" opacity=".21"/>
+      <rect x="13.5" width="1.5" height="61" fill="#000" opacity=".15"/>
+      <g fill="#f3d9a8" opacity=".85">
+        <rect x="2.5" y="8" width="10" height="4"/>
+        
+        <rect x="2.5" y="49" width="10" height="3"/>
+      </g>
+    </g>
 <g transform="translate(84 232)">
           <rect width="540" height="10" fill="#79583f"/>
           <rect width="540" height="6" fill="#a77c53"/>
           <rect width="540" height="1" fill="#cfaa7b"/>
         </g>
-<text class="note" x="8" y="291">One book per completed read · All genres</text></svg>
+<text class="note" x="8" y="291">All genres</text></svg>
